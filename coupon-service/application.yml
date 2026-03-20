@@ -1,0 +1,8 @@
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL} #http://192.168.0.100:8761/eureka/
+  instance:
+    prefer-ip-address: false #true
+    hostname: coupon-service #192.168.0.100
+    appname: CouponService
