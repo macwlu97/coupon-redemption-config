@@ -1,0 +1,9 @@
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+  instance:
+    # Set to true for Docker environments to ensure services find each other via IP
+    prefer-ip-address: true
+    # Unique instance ID to allow scaling
+    instance-id: ${spring.application.name}:${random.value}
